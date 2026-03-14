@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sagar & Associates | Advocate Pradeep Kumar Sagar</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:#e5e5e5;
+line-height:1.7;
+}
+
+/* container */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:0 20px;
+}
+
+/* header */
+
+header{
+background:#000;
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+border-bottom:1px solid #222;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+
+.logo{
+font-size:22px;
+font-weight:700;
+color:#ffd700;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:28px;
+}
+
+.nav-links a{
+color:#ddd;
+text-decoration:none;
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:#ffd700;
+}
+
+/* mobile menu */
+
+.hamburger{
+display:none;
+cursor:pointer;
+}
+
+.hamburger span{
+display:block;
+width:26px;
+height:3px;
+background:white;
+margin:5px 0;
+}
+
+/* hero */
+
+.hero{
+padding-top:120px;
+padding-bottom:80px;
+text-align:center;
+background:linear-gradient(180deg,#000,#121212);
+}
+
+.hero h1{
+font-size:44px;
+color:#ffd700;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:650px;
+margin:auto;
+font-size:18px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.stat{
+text-align:center;
+}
+
+.stat-number{
+font-size:28px;
+font-weight:700;
+color:#ffd700;
+}
+
+.cta{
+margin-top:40px;
+}
+
+.cta a{
+padding:14px 30px;
+background:#ffd700;
+color:black;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* sections */
+
+section{
+padding:90px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:32px;
+margin-bottom:50px;
+color:#ffd700;
+}
+
+/* about */
+
+.about{
+background:#111;
+}
+
+.about-content{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.about img{
+width:100%;
+border-radius:12px;
+}
+
+/* services */
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.service-card{
+background:#121212;
+padding:30px;
+border-radius:10px;
+border:1px solid #222;
+transition:0.3s;
+}
+
+.service-card:hover{
+border-color:#ffd700;
+}
+
+.service-card i{
+font-size:32px;
+color:#ffd700;
+margin-bottom:10px;
+}
+
+/* testimonials */
+
+.testimonials{
+background:#111;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.testimonial{
+background:#121212;
+padding:25px;
+border-radius:10px;
+border:1px solid #222;
+}
+
+.testimonial p{
+font-style:italic;
+}
+
+.testimonial h4{
+margin-top:10px;
+color:#ffd700;
+}
+
+/* contact */
+
+.contact{
+background:#000;
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.contact-item{
+margin-bottom:20px;
+}
+
+.contact-item i{
+color:#ffd700;
+margin-right:10px;
+}
+
+/* footer */
+
+footer{
+background:#000;
+border-top:1px solid #222;
+text-align:center;
+padding:30px;
+font-size:14px;
+}
+
+/* responsive */
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+flex-direction:column;
+background:#000;
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+padding:20px;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.hamburger{
+display:block;
+}
+
+.about-content,
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="container">
+
+<div class="logo">
+<i class="fas fa-scale-balanced"></i> Sagar & Associates
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Practice Areas</a></li>
+<li><a href="#testimonials">Testimonials</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="hamburger" onclick="toggleMenu()">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+</nav>
+</header>
+
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<h1>Advocate Pradeep Kumar Sagar</h1>
+
+<p>
+Nearly two decades of legal practice since 2006. 
+Representing clients in District Courts and High Courts with professionalism,
+integrity and dedication to justice.
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<div class="stat-number">18+</div>
+Years Experience
+</div>
+
+<div class="stat">
+<div class="stat-number">1000+</div>
+Cases Handled
+</div>
+
+<div class="stat">
+<div class="stat-number">Delhi</div>
+High Court Practice
+</div>
+
+</div>
+
+<div class="cta">
+<a href="tel:9818107715">Call for Consultation</a>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="about" id="about">
+
+<div class="container">
+
+<h2 class="section-title">About Advocate</h2>
+
+<div class="about-content">
+
+<div>
+
+<p>
+Advocate Pradeep Kumar Sagar is a dedicated legal professional
+practicing since 2006 with extensive experience in litigation.
+</p>
+
+<p>
+He regularly represents clients before District Courts and High Courts,
+handling cases with professionalism, strong legal understanding and
+commitment to justice.
+</p>
+
+<p>
+Known for ethical advocacy and practical legal advice, he ensures every
+client receives honest consultation and determined representation.
+</p>
+
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="services">
+
+<div class="container">
+
+<h2 class="section-title">Practice Areas</h2>
+
+<div class="services-grid">
+
+<div class="service-card">
+<i class="fas fa-gavel"></i>
+<h3>Civil Litigation</h3>
+<p>Handling civil disputes including property matters, injunctions and recovery suits.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-scale-balanced"></i>
+<h3>Criminal Law</h3>
+<p>Representation in criminal trials, bail applications and defense matters.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-building"></i>
+<h3>Property Disputes</h3>
+<p>Legal assistance in ownership disputes, partition suits and land litigation.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-users"></i>
+<h3>Family Law</h3>
+<p>Divorce, maintenance, custody and matrimonial matters.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-file-signature"></i>
+<h3>Legal Drafting</h3>
+<p>Drafting legal notices, agreements, affidavits and contracts.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-user-tie"></i>
+<h3>Legal Consultation</h3>
+<p>Professional legal advice and case evaluation.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="testimonials" id="testimonials">
+
+<div class="container">
+
+<h2 class="section-title">Client Testimonials</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+<p>"Advocate Pradeep Sagar handled my case professionally and guided me through every step."</p>
+<h4>R. Sharma</h4>
+</div>
+
+<div class="testimonial">
+<p>"Very knowledgeable lawyer. His advice and representation helped me greatly."</p>
+<h4>Anita Verma</h4>
+</div>
+
+<div class="testimonial">
+<p>"Professional, honest and highly experienced advocate."</p>
+<h4>S. Gupta</h4>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="contact-grid">
+
+<div>
+
+<div class="contact-item">
+<i class="fas fa-location-dot"></i>
+G324 3rd Floor<br>
+Karkardooma Courts
+</div>
+
+<div class="contact-item">
+<i class="fas fa-phone"></i>
+<a href="tel:9818107715" style="color:#ffd700;text-decoration:none;">
+9818107715
+</a>
+</div>
+
+<div class="contact-item">
+<i class="fas fa-envelope"></i>
+<a href="mailto:advocatepradeepsagar@gmail.com" style="color:#ffd700;text-decoration:none;">
+advocatepradeepsagar@gmail.com
+</a>
+</div>
+
+</div>
+
+<div>
+
+<p>
+For legal consultation or case inquiries, feel free to contact the office.
+Appointments can be scheduled by phone or email.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>
+© 2026 Sagar & Associates | Advocate Pradeep Kumar Sagar
+</p>
+
+<p style="margin-top:10px;font-size:13px;">
+This website is for informational purposes only and does not constitute legal advice.
+</p>
+
+</footer>
+
+
+<script>
+
+function toggleMenu(){
+document.querySelector(".nav-links").classList.toggle("active");
+}
+
+</script>
+
+</body>
+</html>
